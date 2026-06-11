@@ -1,0 +1,9 @@
+BOT_TOKEN = "BOT_TOKEN"
+
+OPENROUTER_API_KEY = "API-KEY"
+
+BOT_USERNAME = "@QuantumNestBot"
+
+ADMINS = [
+    "YOUR-ID"
+]

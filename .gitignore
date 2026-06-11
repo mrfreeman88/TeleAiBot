@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Env
+.venv/
+ven/
+
+# Database
+*.db
+
+# Secret
+.env
+
+# VSCode
+.vscode/
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
